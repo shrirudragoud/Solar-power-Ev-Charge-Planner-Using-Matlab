@@ -1,0 +1,28 @@
+# Core dependencies
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dateutil>=2.8.2
+
+# Weather API
+meteostat>=1.6.0
+
+# Distance/Routing API
+openrouteservice>=2.3.0
+
+# Data visualization
+matplotlib>=3.7.0
+plotly>=5.14.0
+
+# UI (PyQt6 as mentioned in project plan)
+PyQt6>=6.5.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Date/time handling
+pytz>=2023.3
+
+# Optional: For data export
+openpyxl>=3.1.0
+

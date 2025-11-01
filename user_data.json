@@ -1,0 +1,15 @@
+{
+  "location": {
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "timezone": "Asia/Kolkata"
+  },
+  "solar": {
+    "num_panels": 22,
+    "panel_wattage": 400.0,
+    "panel_efficiency": 18.0,
+    "inverter_efficiency": 96.0,
+    "tilt_angle": 30.0,
+    "azimuth": 180.0
+  }
+}
